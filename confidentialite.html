@@ -42,13 +42,13 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius
 <main>
 <a class="haut" href="index.html"><svg aria-hidden="true" viewBox="18 18 72 72"><rect x="0" y="0" width="108" height="108" fill="#2A5B9A"/><g transform="translate(14 14) scale(1.25 1.25)"><path d="M26,14L19,50M45,14L38,50" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/></g></svg>Parallèle</a>
 <h1>Politique de confidentialité de Parallèle</h1>
-<p class="date">Dernière mise à jour&nbsp;: 25&nbsp;décembre&nbsp;2026</p>
+<p class="date">Dernière mise à jour&nbsp;: 26&nbsp;décembre&nbsp;2026</p>
 
 <div class="bref">
 <p><strong>En bref</strong></p>
 <ul>
 <li>Sans le mode entre amis, rien ne quitte ton téléphone&nbsp;: pas de compte, pas de statistiques d'usage, pas de publicité.</li>
-<li>Le mode entre amis est facultatif. Si tu crées un profil, ton pseudo, tes statistiques de jeu, tes exploits et tes meilleurs temps sont enregistrés sur un serveur pour que tes amis les voient. Aucune adresse e-mail n'est demandée.</li>
+<li>Le mode entre amis est facultatif. Si tu crées un profil, ton pseudo, tes statistiques de jeu, tes exploits, tes meilleurs temps, tes duels et ta garde-robe (ton personnage, tes pièces, tes coffres et les cadeaux entre amis) sont enregistrés sur un serveur pour que tes amis les voient. Aucune adresse e-mail n'est demandée.</li>
 <li>L'application peut télécharger elle-même les mises à jour de son contenu&nbsp;: l'hébergeur de ces fichiers voit alors l'adresse IP de ton téléphone.</li>
 <li>Aucune donnée n'est vendue ni utilisée pour de la publicité.</li>
 </ul>
@@ -98,14 +98,17 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius
 <h3 id="duels">Les duels</h3>
 <p>Tu peux défier un ami en direct sur un niveau d'un jeu. Pour chaque duel, le serveur enregistre qui a invité qui, le jeu et le niveau, l'état du duel et ses dates (invitation, acceptation, départ, fin), puis, pour chacun de vous deux, la progression pendant la partie, le dernier signe de vie, les étoiles, le temps, un éventuel abandon ou forfait, et le résultat. L'application cherche les invitations toutes les 20&nbsp;secondes quand elle est ouverte, et interroge le serveur environ chaque seconde, seulement sur les écrans du duel.</p>
 <p>Le déroulé d'un duel et votre bilan (victoires, défaites, matchs nuls) ne sont visibles que par vous deux&nbsp;; une victoire est annoncée dans le fil d'activité des amis du gagnant, avec le jeu, le niveau, les étoiles et les temps («&nbsp;Zoé a battu Tom en duel&nbsp;»). Les invitations sans suite (refusées, expirées ou annulées) sont effacées au bout de 7&nbsp;jours. Les duels terminés sont gardés tant que vos deux comptes existent&nbsp;: ils disparaissent avec le compte de l'un de vous.</p>
+<h3 id="garde-robe">La garde-robe</h3>
+<p>Le serveur enregistre ton personnage (forme, couleur, yeux, pièces portées), les pièces que tu as obtenues et leur nombre, tes éclats, tes coffres (source, date, contenu une fois ouverts), deux compteurs de garantie, les étoiles, les boss et les bonus du Parcours qui comptent pour les coffres, et les cadeaux que tu fais ou reçois (de qui, à qui, quelle pièce, quand).</p>
+<p>Tes amis voient ton personnage et le nombre de pièces de ta collection. Un cadeau n'est vu que par celui qui l'offre et celui qui le reçoit. Pour les autres joueurs, tes pièces comptent seulement dans les totaux «&nbsp;Obtenue par N joueurs&nbsp;», sans ton pseudo. Certaines trouvailles dans les coffres sont annoncées dans le fil de tes amis.</p>
 <h3>Pourquoi et sur quelle base</h3>
 <p>Ces données servent uniquement à faire fonctionner le mode entre amis. La base légale est ton consentement, donné en créant ton profil (article&nbsp;6.1.a du RGPD). Tu le retires en supprimant ton compte.</p>
 <h3>Hébergeur</h3>
 <p>Le serveur est fourni par Supabase (supabase.com), qui héberge la base de données et les comptes anonymes en tant que sous-traitant de l'éditeur. Les données sont stockées en Europe, dans le centre de données choisi pour le projet. Supabase peut traiter certaines données techniques hors d'Europe&nbsp;; ces transferts sont encadrés par son accord de traitement des données (DPA). Comme tout service en ligne, Supabase enregistre aussi des journaux techniques des connexions (adresse IP, date et heure, en-tête «&nbsp;User-Agent&nbsp;») pour la sécurité du service. Les échanges entre l'application et Supabase sont chiffrés (HTTPS).</p>
 <h3>Durée de conservation</h3>
-<p>Les données sont conservées tant que ton compte existe, sauf les exploits du fil et leurs réactions, supprimés au bout de 90&nbsp;jours, les relances, supprimées au bout de 7&nbsp;jours, les résultats de chaque semaine, supprimés au bout de 12&nbsp;mois, et les duels, dont les durées sont données plus haut. Un compte sans activité pendant 12&nbsp;mois est supprimé avec tout ce qui s'y rattache.</p>
+<p>Les données sont conservées tant que ton compte existe, sauf les exploits du fil et leurs réactions, supprimés au bout de 90&nbsp;jours, les relances, supprimées au bout de 7&nbsp;jours, les résultats de chaque semaine, supprimés au bout de 12&nbsp;mois, les cadeaux, supprimés au bout de 90&nbsp;jours, les coffres ouverts, supprimés au bout de 30&nbsp;jours, et les duels, dont les durées sont données plus haut. Un compte sans activité pendant 12&nbsp;mois est supprimé avec tout ce qui s'y rattache.</p>
 <h3 id="suppression">Supprimer ton compte</h3>
-<p>Dans l'application, page Amis, «&nbsp;Supprimer mon compte&nbsp;», puis confirmation&nbsp;: ton profil, tes liens d'amitié, tes exploits, tes réactions, tes relances, tes records, tes résultats de semaine, tes duels et ton compte anonyme sont supprimés du serveur, et ton identifiant est retiré des exploits de tes amis. Sans l'application, suis la page <a href="suppression.html">Supprimer son compte</a>.</p>
+<p>Dans l'application, page Amis, «&nbsp;Supprimer mon compte&nbsp;», puis confirmation&nbsp;: ton profil, tes liens d'amitié, tes exploits, tes réactions, tes relances, tes records, tes résultats de semaine, tes duels, ta garde-robe (personnage, pièces, éclats, coffres, cadeaux) et ton compte anonyme sont supprimés du serveur, et ton identifiant est retiré des exploits de tes amis. Sans l'application, suis la page <a href="suppression.html">Supprimer son compte</a>.</p>
 <p>Si tu désinstalles l'application ou effaces ses données sans supprimer ton compte, l'application perd l'accès à ce compte&nbsp;: demande alors sa suppression par e-mail. Après une suppression, l'application d'un ami peut encore afficher la dernière copie de ton profil jusqu'à sa prochaine mise à jour.</p>
 
 <h2 id="mises-a-jour">4. Les mises à jour automatiques du contenu</h2>
